@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Temur Sheraliyev | Shaxsiy blog</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2e;--text:#edf2ff;--muted:#aab6d3;--blue:#58c7ff;--purple:#a78bfa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#20224b 0,transparent 35%),var(--bg);color:var(--text);font-family:Arial, sans-serif;line-height:1.65}
+header{position:sticky;top:0;background:#0b1020eF;backdrop-filter:blur(12px);border-bottom:1px solid #ffffff18;z-index:5}
+nav{max-width:1000px;margin:auto;padding:15px 22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:.5px}.logo span{color:var(--blue)}
+nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-size:14px}nav a:hover{color:var(--blue)}
+main{max-width:1000px;margin:auto;padding:30px 22px 70px}
+.hero{min-height:390px;display:flex;flex-direction:column;justify-content:center;padding:45px 0}
+.tag{color:var(--blue);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.08;margin:15px 0}
+h1 span{background:linear-gradient(90deg,var(--blue),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{max-width:650px;color:var(--muted);font-size:18px}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.pill{border:1px solid #58c7ff55;background:#58c7ff12;padding:7px 13px;border-radius:30px;font-size:13px;color:#cceeff}
+section{margin-top:30px;scroll-margin-top:85px}.section-title{font-size:27px;margin:0 0 16px}.section-title span{color:var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.card{background:linear-gradient(145deg,#151f36,#101729);border:1px solid #ffffff14;border-radius:18px;padding:21px;box-shadow:0 12px 35px #0002}
+.card h3{margin:0 0 8px}.card p{color:var(--muted);margin:0}
+.icon{font-size:25px;margin-bottom:9px}
+.about{font-size:16px;color:var(--muted)}
+.project{border-left:3px solid var(--blue)}
+footer{text-align:center;color:var(--muted);padding:30px 10px;border-top:1px solid #ffffff18;margin-top:55px;font-size:13px}
+.small{font-size:13px;color:var(--muted)}
+@media(max-width:600px){nav{justify-content:center}nav a{margin:0 7px}.hero{min-height:340px}}
+</style>
+</head>
+<body>
+<header><nav><div class="logo">TEMUR<span>.</span></div><div>
+<a href="#about">Men haqimda</a><a href="#interests">Qiziqishlar</a><a href="#skills">Ko‘nikmalar</a><a href="#projects">Ishlarim</a>
+</div></nav></header>
+<main>
+<div class="hero">
+<div class="tag">Shaxsiy blog • O‘quv portfolio</div>
+<h1>Salom, men<br><span>Temur Sheraliyev</span></h1>
+<p class="lead">Men 14 yoshdaman. Texnologiyalar, dasturlash va yangi bilimlarni o‘rganishga qiziqaman. Bu blogda o‘zim, qiziqishlarim va bajargan ishlarim haqida yozaman.</p>
+<div class="pills"><span class="pill">14 yosh</span><span class="pill">Python o‘rganuvchisi</span><span class="pill">Kelajak dasturchisi</span></div>
+</div>
+
+<section id="about">
+<h2 class="section-title"><span>01.</span> Men haqimda</h2>
+<div class="card"><p class="about">Mening ism-familiyam Temur Sheraliyev. Men bilim olishni, kompyuter texnologiyalarini o‘rganishni va yangi loyihalar yaratishni yoqtiraman. Hozirda dasturlash bo‘yicha bilimlarimni bosqichma-bosqich rivojlantiryapman. Maqsadim — kuchli dasturchi bo‘lish va foydali loyihalar yaratish.</p></div>
+</section>
+
+<section id="interests">
+<h2 class="section-title"><span>02.</span> Qiziqishlarim</h2>
+<div class="grid">
+<div class="card"><div class="icon">💻</div><h3>Dasturlash</h3><p>Python va dasturlash asoslarini o‘rganish, kod yozish va muammolarga yechim topish.</p></div>
+<div class="card"><div class="icon">🤖</div><h3>Sun’iy intellekt</h3><p>AI imkoniyatlari va yangi texnologiyalar qanday ishlashini bilishga qiziqaman.</p></div>
+<div class="card"><div class="icon">🧠</div><h3>Mantiqiy fikrlash</h3><p>Matematika, masalalar va yangi bilimlar orqali fikrlash qobiliyatimni rivojlantiraman.</p></div>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="section-title"><span>03.</span> O‘rganayotgan ko‘nikmalarim</h2>
+<div class="grid">
+<div class="card"><h3>Python</h3><p>O‘zgaruvchilar, shart operatorlari, sikllar, funksiyalar va class bilan ishlash.</p></div>
+<div class="card"><h3>OOP</h3><p>Class, object va obyektga yo‘naltirilgan dasturlash tushunchalarini o‘rganish.</p></div>
+<div class="card"><h3>Muammo yechish</h3><p>Vazifalarni kichik qismlarga ajratish va mantiqiy yechim topish.</p></div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="section-title"><span>04.</span> Loyihalarim va ishlarim</h2>
+<div class="grid">
+<div class="card project"><h3>Telegram Quiz Bot</h3><p>Python yordamida savol-javob viktorinasi uchun Telegram bot yaratish ustida ishlayapman.</p><p class="small">Holati: o‘rganish va ishlab chiqish jarayonida</p></div>
+<div class="card project"><h3>Python mashqlari</h3><p>Python asoslari va OOP bo‘yicha kichik amaliy dasturlar yozib, bilimlarimni mustahkamlayman.</p><p class="small">Holati: muntazam mashq qilinmoqda</p></div>
+<div class="card project"><h3>Shaxsiy blog</h3><p>Ushbu veb-sahifa — o‘zimni tanishtirish va o‘rganish jarayonimni tartibli ko‘rsatish uchun tayyorlangan portfolio.</p><p class="small">Holati: tayyor</p></div>
+</div>
+</section>
+
+<section>
+<h2 class="section-title"><span>05.</span> Maqsadlarim</h2>
+<div class="card"><p class="about">Har kuni yangi narsa o‘rganish, Python bo‘yicha bilimlarimni oshirish, mustaqil loyihalar yaratish va kelajakda malakali dasturchi bo‘lish.</p></div>
+</section>
+<footer>© 2026 Temur Sheraliyev · Shaxsiy o‘quv blogi<br><span class="small">Bu sahifa ta’limiy portfolio sifatida tayyorlangan.</span></footer>
+</main>
+</body>
+</html>
